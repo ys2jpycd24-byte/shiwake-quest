@@ -1,5 +1,5 @@
-const CACHE_NAME = 'shiwake-quest-v1-6-growth-autosync';
-const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
+const CACHE_NAME = 'shiwake-quest-v2-6-secret-stages';
+const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './assets/gear/weapon_bronze_blade.png', './assets/gear/weapon_account_staff.png', './assets/gear/weapon_star_sword.png', './assets/gear/armor_travel_cloak.png', './assets/gear/armor_ledger_robe.png', './assets/gear/armor_moon_armor.png', './assets/gear/accessory_lucky_charm.png', './assets/gear/accessory_silver_ring.png', './assets/gear/accessory_star_pendant.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(SHELL)).then(() => self.skipWaiting()));
 });
